@@ -17,5 +17,7 @@ This crashes
 rake test --trace
 ```
 
-
-
+To see this same thing without Rake. run
+```bash
+ruby without_rake_example.rb
+```
